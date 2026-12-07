@@ -1,0 +1,690 @@
+/* VARIABLES GLOBALES */
+
+:root {
+    --fondo-principal: #10151E;
+    --fondo-secundario: #172333;
+    --fondo-tabla-hover: #22354D;
+    --color-acento: #00D9FF;
+    --color-hover: #FF6B00;
+    --borde-tarjeta: #2A3B50;
+    --borde-input: #2A3B56;
+    --texto-blanco: #FFFFFF;
+    --texto-principal: #F5F7FA;
+    --texto-secundario: #C1CDDA;
+    --texto-placeholder: #6C7D93;
+    --texto-oscuro: #10151E;
+}
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Estilos generales de toda la página. */
+body {
+    background-color: var(--fondo-principal); 
+    color: var(--texto-principal);            
+    font-family: Arial, sans-serif;
+    margin: 0;                 
+    line-height: 1.5;        
+}
+
+img {
+    max-width: 100%;
+}
+
+/* CABECERA PRINCIPAL */
+
+.cabecera-principal {
+    background-color: var(--fondo-secundario);
+    display: flex;                 
+    justify-content: space-between; 
+    align-items: center;          
+    padding: 20px 5%;              
+    gap: 20px;                     
+    flex-wrap: wrap;             
+}
+
+header h1 {
+    color: var(--texto-blanco);
+    font-size: 1.75rem;  
+    margin: 0;
+}
+
+header h1 span {
+    color: var(--color-acento);     
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--texto-blanco);
+    text-decoration: none;  /* Quita el subrayado */
+    font-size: 0.9375rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--color-acento);
+}
+
+.btn-iniciar-sesion {
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro);
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-iniciar-sesion:hover {
+    background-color: var(--color-hover);
+    color: var(--texto-blanco);
+}
+
+/* PORTADA PRINCIPAL */
+
+#inicio {
+    text-align: center;
+    padding: 40px 5% 60px;
+    background-color: var(--fondo-principal);
+}
+
+/* Imagen principal de la portada. */
+#inicio img {
+    display: block;
+    width: 100%;         
+    max-width: 1100px;   
+    height: auto;       
+    aspect-ratio: 1100 / 420;
+    object-fit: cover;  
+    border-radius: 15px;
+    margin: 0 auto;    
+}
+
+#inicio h2 {
+    color: var(--texto-blanco);
+    font-size: clamp(1.75rem, 4vw, 2.625rem);
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+#inicio p {
+    color: var(--texto-secundario);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* BOTONES DE LA PORTADA */
+
+.botones-inicio {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.boton-principal {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro);
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.boton-secundario {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--texto-blanco);
+    border: 2px solid var(--color-acento);
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.boton-principal:hover {
+    background-color: var(--color-hover);
+    color: var(--texto-blanco);
+}
+
+.boton-secundario:hover {
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro);
+}
+
+/* EVENTOS DESTACADOS */
+
+.eventos {
+    padding: 50px 5%;
+}
+
+.contenedor-eventos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Diseño de cada tarjeta. */
+.contenedor-eventos article {
+    background-color: var(--fondo-secundario);
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid var(--borde-tarjeta);
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.contenedor-eventos article:hover {
+    transform: translateY(-8px);
+    border-color: var(--color-acento);
+}
+
+.contenedor-eventos article img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* BOTONES DE INSCRIPCIÓN DE EVENTOS */
+
+.boton-evento {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro);
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.boton-evento:hover {
+    background-color: var(--color-hover);
+    color: var(--texto-blanco);
+    transform: translateY(-3px);
+}
+
+/* FORMULARIO DE INSCRIPCIÓN */
+
+.seccion-inscripcion {
+    padding: 50px 5%;
+}
+
+.seccion-inscripcion h2,
+.seccion-inscripcion > p {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#formulario-inscripcion {
+    background-color: var(--fondo-secundario);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid var(--borde-input);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#formulario-inscripcion label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#formulario-inscripcion input:not([type="checkbox"]),
+#formulario-inscripcion select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--borde-input);
+    background-color: var(--fondo-principal);
+    color: var(--texto-blanco);
+    font-size: 16px;
+}
+
+#formulario-inscripcion input:not([type="checkbox"]):focus,
+#formulario-inscripcion select:focus {
+    outline: none;
+    border-color: var(--color-acento);
+}
+
+#formulario-inscripcion .aceptacion {
+    margin-top: 20px;
+}
+
+#formulario-inscripcion .aceptacion label {
+    display: inline;
+    font-weight: normal;
+}
+
+#formulario-inscripcion button {
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro);
+    border: none;
+    border-radius: 10px;
+    padding: 15px 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#formulario-inscripcion button:hover {
+    background-color: var(--color-hover);
+    color: var(--texto-blanco);
+}
+
+/* CALENDARIO DE EVENTOS DEPORTIVOS */
+
+.seccion-calendario {
+    padding: 50px 5%;
+    min-width: 0;
+}
+
+.tabla-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+    border-radius: 15px;
+    border: 1px solid var(--borde-input);
+}
+
+.seccion-calendario table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    background-color: var(--fondo-secundario);
+}
+
+.seccion-calendario th {
+    background-color: var(--fondo-tabla-hover);
+    color: var(--color-acento);
+    padding: 15px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.seccion-calendario td {
+    padding: 15px;
+    border-bottom: 1px solid var(--borde-input);
+    white-space: nowrap;
+}
+
+.seccion-calendario tbody tr:hover {
+    background-color: var(--fondo-tabla-hover);
+}
+
+.seccion-calendario caption {
+    padding: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* DEPORTES */
+
+.deportes {
+    padding: 50px 5%;
+}
+
+.contenedor-deportes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.contenedor-deportes article {
+    background-color: var(--fondo-secundario);
+    border: 1px solid var(--borde-tarjeta);
+    border-radius: 15px;
+    padding: 20px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.contenedor-deportes article:hover {
+    transform: translateY(-8px);
+    border-color: var(--color-acento);
+}
+
+.contenedor-deportes article img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+/* CÓMO FUNCIONA ROCKTHESPORTS */
+
+.seccion-funcionamiento {
+    padding: 50px 5%;
+}
+
+.contenedor-pasos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.contenedor-pasos article {
+    background-color: var(--fondo-secundario);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid var(--borde-tarjeta);
+}
+
+/* SECCIÓN ORGANIZADORES */
+
+.seccion-organizadores {
+    background-color: var(--fondo-secundario);
+    padding: clamp(20px, 4vw, 40px);
+    border-radius: 15px;
+    margin: 40px 5%;
+}
+
+.boton-organizadores {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro);
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.boton-organizadores:hover {
+    background-color: var(--color-hover);
+    color: var(--texto-blanco);
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: var(--fondo-secundario);
+    padding: 30px 5%;
+    border-radius: 15px;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* ==========================================================================
+   ESTILOS PARA FORMULARIOS DE INICIO DE SESIÓN Y REGISTRO
+   ========================================================================== */
+
+/* Contenedores de secciones principales */
+.contenedor-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 120px);
+    padding: 40px 5%;
+}
+
+.inicio-sesion,
+.registro {
+    width: 100%;
+    max-width: 480px;
+    position: relative;
+}
+
+/* Cajas de formulario */
+.formulario-inicio-sesion,
+.formulario-registro {
+    background-color: var(--fondo-secundario);
+    padding: 35px 30px;
+    border-radius: 15px;
+    border: 1px solid var(--borde-input);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.formulario-inicio-sesion h1,
+.formulario-registro h1 {
+    color: var(--texto-blanco);
+    font-size: 1.75rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Campos de entrada */
+.campo-form {
+    margin-bottom: 20px;
+}
+
+.campo-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--texto-principal);
+    font-size: 0.9375rem;
+}
+
+.campo-form input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--borde-input);
+    background-color: var(--fondo-principal);
+    color: var(--texto-blanco);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.campo-form input:not([type="checkbox"]):focus {
+    border-color: var(--color-acento);
+}
+
+.campo-form input::placeholder {
+    color: var(--texto-placeholder);
+}
+
+/* Campo Checkbox personalizado */
+.campo-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.campo-checkbox label {
+    display: inline;
+    margin-bottom: 0;
+    font-weight: normal;
+    color: var(--texto-secundario);
+    cursor: pointer;
+}
+
+.campo-checkbox input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--color-acento);
+    cursor: pointer;
+}
+
+/* Botón de envío submit */
+.btn-enviar {
+    width: 100%;
+    background-color: var(--color-acento);
+    color: var(--texto-oscuro);
+    border: none;
+    border-radius: 8px;
+    padding: 14px 20px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: var(--color-hover);
+    color: var(--texto-blanco);
+}
+
+/* Enlaces del formulario */
+.enlaces-formulario {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.enlaces-formulario a {
+    color: var(--color-acento);
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color 0.3s;
+}
+
+.enlaces-formulario a:hover {
+    color: var(--color-hover);
+    text-decoration: underline;
+}
+
+/* Botón Volver */
+.btn-volver {
+    display: inline-flex;
+    align-items: center;
+    color: var(--color-acento);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9375rem;
+    margin-bottom: 20px;
+    transition: color 0.3s;
+}
+
+.btn-volver:hover {
+    color: var(--color-hover);
+}
+
+/* ADAPTACIÓN RESPONSIVA */
+
+/* TABLETS: hasta 1100px */
+@media (max-width: 1100px) {
+    .cabecera-principal {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .contenedor-eventos,
+    .contenedor-deportes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contenedor-pasos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    footer {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MÓVILES: hasta 768px */
+@media (max-width: 768px) {
+    .cabecera-principal {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 0.875rem;
+    }
+
+    #inicio {
+        padding: 25px 15px 40px;
+    }
+
+    #inicio img {
+        aspect-ratio: 4 / 3;
+    }
+
+    #inicio p {
+        font-size: 1rem;
+    }
+
+    .eventos {
+        padding: 30px 15px;
+    }
+
+    .contenedor-eventos,
+    .contenedor-deportes,
+    .contenedor-pasos {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .seccion-organizadores {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+    nav {
+        gap: 10px;
+    }
+    nav a {
+        font-size: 0.8125rem;
+    }
+    .botones-inicio {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .boton-secundario {
+        width: 100%;
+    }
+    .contenedor-eventos article,
+    .contenedor-deportes article,
+    .contenedor-pasos article {
+        padding: 15px;
+    }
+    .boton-organizadores {
+        display: block;
+        width: 100%;
+    }
+    .formulario-inicio-sesion,
+    .formulario-registro {
+        padding: 25px 20px;
+    }
+}
