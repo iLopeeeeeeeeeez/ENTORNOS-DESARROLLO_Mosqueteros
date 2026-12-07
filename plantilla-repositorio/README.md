@@ -1,16 +1,20 @@
-# RETO · <Nombre de la organización>
+# RETO · RockTheSport
 
-<!-- LAB 01: sustituid todo lo que está entre < > y borrad estos comentarios. -->
+Tras analizar todo el proceso de una competición deportiva y las labores de gestión, la plataforma se ha diseñado para cubrir las carencias operativas de dos perfiles de usuario distintos.
 
-<Qué problema resuelve el proyecto, para quién y qué partes tiene, en 3-4 frases.>
+Por un lado, los deportistas pueden consultar los detalles clave de cada prueba (fecha, ubicación, precio, dificultad o seguridad), inscribirse online, seguir el estado de su solicitud y revisar sus marcas y clasificación final.
+
+Por otro lado, los organizadores disponen de herramientas para crear eventos por ediciones y ciudades, controlar el aforo disponible y gestionar las inscripciones validándolas y asignando dorsales.
+
+Finalmente, los oganizadores también se encarga de publicar y registrar los resultados oficiales de cada carrera en el sistema.
 
 ## Equipo
 
 | Integrante | Usuario Git | Responsabilidad principal |
 | --- | --- | --- |
-| <Nombre Apellido> | <@usuario> | <Programación / BBDD / Web / Coordinación> |
-| <Nombre Apellido> | <@usuario> | <...> |
-| <Nombre Apellido> | <@usuario> | <...> |
+| Ivan Garzon | @Pro-Ivan23 |  Web / Coordinación |
+| Alberto Lopéz | @iLopeeeeeeeeeez | BBDD |
+| Fausto Morocho | @FaustoMorocho5| Programación |
 
 ## Índice de la documentación
 
@@ -42,8 +46,8 @@
 
 | Herramienta | Versión | Para qué |
 | --- | --- | --- |
-| JDK | <21> | Compilar y ejecutar la aplicación |
-| <MySQL / MariaDB> | <8.0> | Base de datos |
+| JDK | 21 | Compilar y ejecutar la aplicación |
+| MySQL Workbench | 8.0.46 | Base de datos |
 | <Conector JDBC> | <...> | Conexión de Java con la base de datos |
 | Navegador web | Actual | Ver la web |
 
@@ -51,7 +55,7 @@
 
 1. Crear la base de datos: ver [guía de reconstrucción](docs/bbdd/README.md).
 2. <Abrir el proyecto Java en Eclipse y configurar la conexión en ...>
-3. <Abrir web/index.html en el navegador.>
+3. Abrir web/index.html en el navegador.
 
 ### Dependencias entre partes
 
