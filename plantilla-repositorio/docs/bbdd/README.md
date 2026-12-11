@@ -17,31 +17,31 @@ Desde la raíz del repositorio:
 1. Crear la base de datos vacía:
 
    ```bash
-   mysql -u root -p -e "CREATE DATABASE <nombre_bd>;"
+   mysql -u root -p -e "CREATE DATABASE rockthesports;"
    ```
 
 2. Crear las tablas:
 
    ```bash
-   mysql -u root -p <nombre_bd> < bbdd/sql/01-esquema.sql
+   mysql -u root -p rockthesports < bbdd/sql/01-esquema.sql
    ```
 
 3. Cargar los datos de prueba:
 
    ```bash
-   mysql -u root -p <nombre_bd> < bbdd/sql/02-datos-prueba.sql
+   mysql -u root -p rockthesports < bbdd/sql/02-datos-prueba.sql
    ```
 
 4. Comprobar:
 
    ```bash
-   mysql -u root -p <nombre_bd> -e "SHOW TABLES;"
+   mysql -u root -p rockthesports -e "SHOW TABLES;"
    ```
 
-   Deben aparecer las tablas: <usuario, reserva, ...>
+   Deben aparecer las tablas: ciudad, evento-deportivo, edicion, inscripcion, deportistas, tiempo-rendimiento.
 
 ## Probado por
 
 | Fecha | Quién | Resultado |
 | --- | --- | --- |
-| <2026-11-xx> | <Nombre> | <Reconstruida sin errores / problemas encontrados> |
+| 2026-11-12 | @iLopeeeeeeeeeez,@FaustoMorocho5 | Reconstruida sin errores |
