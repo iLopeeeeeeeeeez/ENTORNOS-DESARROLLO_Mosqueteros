@@ -1,16 +1,16 @@
 # Trazabilidad de una funcionalidad
+| Nombre | Módulo | Ubicación | Función a tratar|
 
-<!-- LAB 05: elegid una funcionalidad completa del RETO y usad nombres reales
-     que existan en el código, la base de datos y la web. El ejemplo es orientativo. -->
+| Tabla INSCRIPCION | BBDD | [01-esquema.sql](../bbdd/sql/01-esquema.sql) | Inscribirse a una edición deportiva |
 
-**Funcionalidad:** <registro de un nuevo usuario>
+**Funcionalidad:** Inscripción de un deportista a una edición deportiva.
 
 | Capa | Elemento | Detalle |
 | --- | --- | --- |
-| Web | `<registro.html>` | <Formulario con nombre, email y contraseña> |
-| Java | `<UsuarioService.registrar(Usuario)>` | <Valida los datos y llama a UsuarioDAO.insertar> |
-| BBDD | tabla `<usuario>` | <Columnas nombre, email (UNIQUE), fecha_alta> |
+| Web | web/ | Interfaz web desde la que se consulta la información de los eventos deportivos. |
+| Java | programacion/src/ | Gestiona las operaciones relacionadas con el programa. |
+| BBDD | Tabla INSCRIPCION | Almacena el identificador de inscripción, estado, dorsal y edición a la que pertenece. |
 
 ## Recorrido
 
-<En 3-4 frases: qué pasa desde que la persona usa la web hasta que el dato queda guardado, y qué ocurre si algo falla. Ejemplo: el formulario envía los datos, la clase los valida y los inserta; si el email ya existe, la restricción UNIQUE lo impide y se muestra un error.>
+El usuario consulta los eventos deportivos disponibles y selecciona una edición. La aplicación gestiona la inscripción y almacena los datos correspondientes en la base de datos. La tabla INSCRIPCION registra la inscripción con un estado inicial con valor de Pendiente. Si se produce algún error al guardar los datos, la inscripción no se completa correctamente.
