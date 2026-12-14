@@ -15,5 +15,5 @@ out/
 Thumbs.db
 
 # Javadoc generado (se regenera; ver docs/programacion/README.md)
-# Si el profesor pide subirlo al repositorio, borrad la línea siguiente.
-docs/programacion/javadoc/
+
+

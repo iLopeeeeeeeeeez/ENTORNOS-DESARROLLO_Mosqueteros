@@ -1,13 +1,19 @@
 # Documentación de Programación
 
-<!-- LAB 02: sustituid lo que está entre < > y borrad estos comentarios. -->
-
 ## Clases principales
 
 | Clase | Paquete | Responsabilidad |
 | --- | --- | --- |
-| <UsuarioService> | <com.reto.servicio> | <Alta, búsqueda y baja de usuarios> |
-| <...> | <...> | <...> |
+| GestorUsuarios | com.reto.servicio | Alta, búsqueda y baja de usuarios |
+| GestorReservas| com.reto.servicio |  precios , búsqueda y cancelacion de reservas |
+| Pista | com.reto.modelo | Representa una pista deportiva disponible para alquiler en una instalación. |
+| Reserva | com.reto.modelo | Representa la reserva de una pista deportiva realizada por un usuario en una fecha y hora concretas. |
+| Usuario| com.reto.modelo | Representa un usuario del sistema con su nombre identificativo y su contraseña. |
+|Main | com.reto.app | Punto de entrada de la aplicación de gestión del polideportivo por consola. |
+| Teclado | com.reto.app | Proporciona métodos estáticos para capturar números enteros acotados, cadenas de texto y fechas con formato específico. |
+
+
+
 
 ## Cómo generar el Javadoc
 
